@@ -261,7 +261,7 @@ importers:
         version: 1.51.0(react@19.3.1)
       convex-helpers:
         specifier: ^0.1.136
-        version: 0.1.136(convex@1.51.0(react@19.3.1))(prettier@3.10.1)(react@19.3.1)(typescript@6.0.3)(zod@4.6.7)
+        version: 0.1.139(convex@1.51.0(react@19.3.1))(prettier@3.10.1)(react@19.3.1)(typescript@6.0.3)(zod@4.6.7)
       convex-test:
         specifier: ^0.0.73
         version: 0.0.73(convex@1.51.0(react@19.3.1))
@@ -2991,12 +2991,12 @@ packages:
       zod:
         optional: true
 
-  convex-helpers@0.1.136:
-    resolution: {integrity: sha512-GoveeoUdEyg0hpCNNAjAimgn4P3mx7f8Yy5oSISck9AquxfL3NbtQesUwhZLrDkCWasK2i1COjb7ZjQseonovA==}
+  convex-helpers@0.1.139:
+    resolution: {integrity: sha512-z+5nwqR5l8n8siCTFVC+Wii9RkPRHZJhePu+I0EsKrFeyqjgIr7yT+S/q9df5Bcyg6W1avEjfqtuR3Q+ygg2Jg==}
     hasBin: true
     peerDependencies:
       '@standard-schema/spec': ^1.0.0
-      convex: ^1.46.0
+      convex: ^1.49.0
       hono: ^4.0.5
       prettier: ^3.0.0
       react: ^17.0.2 || ^18.0.0 || ^19.0.0
@@ -6726,7 +6726,7 @@ snapshots:
   '@convex-dev/batch-worker@0.3.3(convex@1.51.0(react@19.3.1))(prettier@3.10.1)(react@19.3.1)(typescript@6.0.3)(zod@4.6.7)':
     dependencies:
       convex: 1.51.0(react@19.3.1)
-      convex-helpers: 0.1.136(convex@1.51.0(react@19.3.1))(prettier@3.10.1)(react@19.3.1)(typescript@6.0.3)(zod@4.6.7)
+      convex-helpers: 0.1.139(convex@1.51.0(react@19.3.1))(prettier@3.10.1)(react@19.3.1)(typescript@6.0.3)(zod@4.6.7)
       react: 19.3.1
     transitivePeerDependencies:
       - '@standard-schema/spec'
@@ -6738,7 +6738,7 @@ snapshots:
   '@convex-dev/batch-worker@0.3.5(convex@1.51.0(react@19.3.1))(prettier@3.10.1)(react@19.3.1)(typescript@6.0.3)(zod@4.6.7)':
     dependencies:
       convex: 1.51.0(react@19.3.1)
-      convex-helpers: 0.1.136(convex@1.51.0(react@19.3.1))(prettier@3.10.1)(react@19.3.1)(typescript@6.0.3)(zod@4.6.7)
+      convex-helpers: 0.1.139(convex@1.51.0(react@19.3.1))(prettier@3.10.1)(react@19.3.1)(typescript@6.0.3)(zod@4.6.7)
     transitivePeerDependencies:
       - '@standard-schema/spec'
       - hono
@@ -8708,7 +8708,7 @@ snapshots:
       typescript: 6.0.3
       zod: 4.6.7
 
-  convex-helpers@0.1.136(convex@1.51.0(react@19.3.1))(prettier@3.10.1)(react@19.3.1)(typescript@6.0.3)(zod@4.6.7):
+  convex-helpers@0.1.139(convex@1.51.0(react@19.3.1))(prettier@3.10.1)(react@19.3.1)(typescript@6.0.3)(zod@4.6.7):
     dependencies:
       convex: 1.51.0(react@19.3.1)
     optionalDependencies:
